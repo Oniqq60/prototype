@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КИБТ - Разработка мобильных и корпоративных приложений</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo.png" alt="КИБТ логотип" class="logo-img">
+                    <span class="logo-text">КИБТ</span>
+                </div>
+                <nav class="nav">
+                    <a href="#examples">Примеры</a>
+                    <a href="#services">Услуги</a>
+                    <a href="#process">Процесс</a>
+                    <a href="#contact">Контакты</a>
+                </nav>
+                <button class="btn btn-outline" onclick="scrollToContact()">Обсудить проект</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Разрабатываем мобильные и корпоративные приложения для вашего бизнеса
+                </h1>
+                <p class="hero-subtitle">
+                    Создаем цифровые решения любой сложности: от стартапов до enterprise-систем
+                </p>
+                <button class="btn btn-primary btn-large" onclick="scrollToContact()">
+                    Обсудить проект
+                </button>
+                
+                <div class="hero-logo-float">
+                    <div class="triangle-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-elements">
+            <div class="glow-circle circle-1"></div>
+            <div class="glow-circle circle-2"></div>
+            <div class="glow-circle circle-3"></div>
+        </div>
+    </section>
+
+    <!-- App Examples Section -->
+    <section class="examples" id="examples">
+        <div class="container">
+            <h2 class="section-title">Примеры наших приложений</h2>
+            <p class="section-subtitle">Различные типы приложений под разные бизнес-сценарии</p>
+            
+            <div class="apps-grid">
+                <!-- App 1: Delivery -->
+                <div class="app-card">
+                    <div class="phone-mockup">
+                        <div class="phone-screen delivery-app">
+                            <div class="app-header">
+                                <span>Доставка</span>
+                            </div>
+                            <div class="app-content">
+                                <div class="delivery-card">
+                                    <div class="truck-icon">🚚</div>
+                                    <h3>Отслеживание заказа</h3>
+                                    <p>№ORD-4596</p>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 75%"></div>
+                                    </div>
+                                    <div class="delivery-status">
+                                        <span class="status active">✓ Принят</span>
+                                        <span class="status active">✓ В пути</span>
+                                        <span class="status">○ Доставлен</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Приложение доставки</h3>
+                    <p>Отслеживание заказов в реальном времени, интеграция с картами</p>
+                </div>
+
+                <!-- App 2: CRM -->
+                <div class="app-card">
+                    <div class="phone-mockup">
+                        <div class="phone-screen crm-app">
+                            <div class="app-header">
+                                <span>CRM Система</span>
+                            </div>
+                            <div class="app-content">
+                                <div class="chart-container">
+                                    <div class="bar-chart">
+                                        <div class="bar" style="height: 60%"></div>
+                                        <div class="bar" style="height: 80%"></div>
+                                        <div class="bar" style="height: 45%"></div>
+                                        <div class="bar" style="height: 90%"></div>
+                                        <div class="bar" style="height: 70%"></div>
+                                    </div>
+                                    <div class="chart-line">
+                                        <svg viewBox="0 0 200 60">
+                                            <path d="M0,50 Q50,40 100,30 T200,20" stroke="#4FC3F7" stroke-width="3" fill="none"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="stats">
+                                    <div class="stat-item">
+                                        <span class="stat-value">+23%</span>
+                                        <span class="stat-label">Продажи</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-value">156</span>
+                                        <span class="stat-label">Клиенты</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>CRM для бизнеса</h3>
+                    <p>Управление клиентами, аналитика продаж, автоматизация</p>
+                </div>
+
+                <!-- App 3: HR/LinkedIn -->
+                <div class="app-card">
+                    <div class="phone-mockup">
+                        <div class="phone-screen hr-app">
+                            <div class="app-header">
+                                <span>HR Портал</span>
+                            </div>
+                            <div class="app-content">
+                                <div class="profile-grid">
+                                    <div class="profile-card">
+                                        <div class="avatar" style="background: #FF7043">АК</div>
+                                        <span>Анна К.</span>
+                                        <small>HR Manager</small>
+                                    </div>
+                                    <div class="profile-card">
+                                        <div class="avatar" style="background: #66BB6A">ДС</div>
+                                        <span>Дмитрий С.</span>
+                                        <small>Developer</small>
+                                    </div>
+                                    <div class="profile-card">
+                                        <div class="avatar" style="background: #42A5F5">МП</div>
+                                        <span>Мария П.</span>
+                                        <small>Designer</small>
+                                    </div>
+                                    <div class="profile-card">
+                                        <div class="avatar" style="background: #AB47BC">ИК</div>
+                                        <span>Иван К.</span>
+                                        <small>Manager</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Корпоративный портал</h3>
+                    <p>Управление персоналом, внутренние коммуникации</p>
+                </div>
+
+                <!-- App 4: SaaS Analytics -->
+                <div class="app-card">
+                    <div class="phone-mockup">
+                        <div class="phone-screen saas-app">
+                            <div class="app-header">
+                                <span>SaaS Analytics</span>
+                            </div>
+                            <div class="app-content">
+                                <div class="heatmap">
+                                    <div class="heatmap-cell" style="background: rgba(255,0,0,0.2)"></div>
+                                    <div class="heatmap-cell" style="background: rgba(255,0,0,0.4)"></div>
+                                    <div class="heatmap-cell" style="background: rgba(255,0,0,0.6)"></div>
+                                    <div class="heatmap-cell" style="background: rgba(255,0,0,0.8)"></div>
+                                    <div class="heatmap-cell" style="background: rgba(255,0,0,0.5)"></div>
+                                    <div class="heatmap-cell" style="background: rgba(255,0,0,0.3)"></div>
+                                </div>
+                                <div class="analytics-metrics">
+                                    <div class="metric">
+                                        <span class="metric-label">Посещений</span>
+                                        <span class="metric-value">24.5K</span>
+                                    </div>
+                                    <div class="metric">
+                                        <span class="metric-label">Конверсия</span>
+                                        <span class="metric-value">3.8%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>SaaS аналитика</h3>
+                    <p>Анализ пользовательского поведения, тепловые карты</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="services">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Скорость</h3>
+                    <p>Быстрая разработка без потери качества. Agile методологии</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Безопасность</h3>
+                    <p>Защита данных на всех уровнях. Соответствие стандартам</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Масштабируемость</h3>
+                    <p>Архитектура готовая к росту. От 100 до 1M пользователей</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎧</div>
+                    <h3>Поддержка 24/7</h3>
+                    <p>Круглосуточная техническая поддержка и мониторинг</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Гибкая цена</h3>
+                    <p>Прозрачное ценообразование. Оплата за результат</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔌</div>
+                    <h3>Интеграции</h3>
+                    <p>Интеграция с любыми системами и API. Готовые коннекторы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <h2 class="section-title">Как мы работаем</h2>
+            <p class="section-subtitle">Прозрачный процесс разработки от идеи до запуска</p>
+            
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Анализ</h3>
+                    <p>Изучаем ваш бизнес, цели и целевую аудиторию</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Дизайн</h3>
+                    <p>Создаем прототипы и UI/UX дизайн</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Разработка</h3>
+                    <p>Пишем чистый код с использованием современных технологий</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Тестирование</h3>
+                    <p>Тщательное тестирование на всех устройствах</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <h3>Запуск</h3>
+                    <p>Публикация в App Store и Google Play</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <h3>Сопровождение</h3>
+                    <p>Поддержка и развитие после запуска</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Давайте обсудим ваш проект</h2>
+                    <p>Заполните форму и мы свяжемся с вами в течение 24 часов</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Телефон</strong>
+                                <p>+7 (123) 123-12-12</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>hello@kibt.ru</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>Адрес</strong>
+                                <p>Томск, ул. Владимира Высоцкого, 33</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="lead-form" id="leadForm">
+                    <h3>Оставить заявку</h3>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Имя *</label>
+                            <input type="text" id="name" name="name" required placeholder="Ваше имя">
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Компания</label>
+                            <input type="text" id="company" name="company" placeholder="Название компании">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Телефон *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="projectType">Тип проекта *</label>
+                        <select id="projectType" name="projectType" required>
+                            <option value="">Выберите тип проекта</option>
+                            <option value="mobile">Мобильное приложение</option>
+                            <option value="corporate">Корпоративное приложение</option>
+                            <option value="saas">SaaS решение</option>
+                            <option value="integration">Интеграция API</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Сообщение о проекте</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Расскажите о вашем проекте..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-large btn-full">
+                        Отправить заявку
+                    </button>
+                    
+                    <p class="form-note">
+                        Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">КИБТ</span>
+                    <p>Разработка мобильных и корпоративных приложений</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#services">Услуги</a>
+                    <a href="#examples">Примеры</a>
+                    <a href="#process">Процесс</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+                <div class="footer-contacts">
+                    <p>+7 (123) 123-12-12</p>
+                    <p>hello@kibt.ru</p>
+                    <p>Томск, ул. Владимира Высоцкого, 33</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 КИБТ. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">✓</div>
+            <h2>Заявка отправлена!</h2>
+            <p>Мы получили вашу заявку и свяжемся с вами в ближайшее время.</p>
+            <button class="btn btn-primary" onclick="closeModal()">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
